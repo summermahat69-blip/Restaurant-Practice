@@ -69,6 +69,7 @@ $menuItems = $stmt->fetchAll();
 </head>
 
 <body>
+    <h2>Welcome to Our Restaurant</h2>
 
 <header>
     <h1>My Restaurant</h1>
